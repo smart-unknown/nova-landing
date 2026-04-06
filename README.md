@@ -1,4 +1,4 @@
-# NOVA — Creative Intelligence Landing Page
+# NOVA — Creative Intelligence Landing Page [![Live Demo](https://img.shields.io/badge/Live_Demo-00ffff?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=0f0f0f)](https://smart-unknown.github.io/nova-landing/)
 
 > **"We don't make tools. We make weapons for creativity."**
 
